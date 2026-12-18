@@ -61,7 +61,7 @@ src/
 ├── 06-shaadi-rsvp.js
 ├── 07-mehndi-pattern.js
 ├── 08-dhaba-rating.js
-├── 09-holi-colors.js
+├── 09-color-mixer.js
 ├── 10-masala-blender.js
 ├── 11-festival-planner.js
 └── 12-panchayat-election.js
@@ -150,7 +150,7 @@ This re-runs tests every time you save a file — very handy while working.
 | 06 | `06-shaadi-rsvp.js` | Sharma ji ki Shaadi RSVP | Callback Functions | 9 |
 | 07 | `07-mehndi-pattern.js` | Priya ki Mehndi Pattern | Recursion | 9 |
 | 08 | `08-dhaba-rating.js` | Highway Dhaba Rating | Higher-Order Functions | 8 |
-| 09 | `09-holi-colors.js` | Holi ke Rang | Pure Functions | 9 |
+| 09 | `09-color-mixer.js` | Color Mixer | Pure Functions | 9 |
 | 10 | `10-masala-blender.js` | Masala Blender Mix | Function Composition | 9 |
 | 11 | `11-festival-planner.js` | Festival Planner App | IIFE / Module Pattern | 9 |
 | 12 | `12-panchayat-election.js` | Panchayat Election System | Capstone: All Concepts Combined | 9 |

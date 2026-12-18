@@ -1,8 +1,7 @@
 /**
- * 🎨 Holi Color Mixer - Pure Functions
+ * Color Mixer - Pure Functions
  *
- * Holi ka festival hai! Rang mix karne hain. Lekin PURE FUNCTIONS use
- * karne hain — matlab:
+ * Colors need to be mixed and managed. Use PURE FUNCTIONS:
  *   1. Input ko KABHI modify mat karo (no mutation)
  *   2. Same input pe HAMESHA same output aaye
  *   3. Koi side effects nahi (no console.log, no external state changes)

@@ -1,6 +1,6 @@
-import { mixColors, adjustBrightness, addToPalette, removeFromPalette, mergePalettes } from '../src/09-holi-colors.js';
+import { mixColors, adjustBrightness, addToPalette, removeFromPalette, mergePalettes } from '../src/09-color-mixer.js';
 
-describe('09 - Holi Color Mixer: Pure Functions (9 pts)', () => {
+describe('09 - Color Mixer: Pure Functions (9 pts)', () => {
   const red = () => ({ name: 'red', r: 255, g: 0, b: 0 });
   const blue = () => ({ name: 'blue', r: 0, g: 0, b: 255 });
   const green = () => ({ name: 'green', r: 0, g: 255, b: 0 });
